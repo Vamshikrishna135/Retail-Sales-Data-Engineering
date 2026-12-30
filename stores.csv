@@ -1,0 +1,9 @@
+store_id,store_name,city,state,store_type
+1,RetailHub Hyderabad,Hyderabad,Telangana,Physical
+2,RetailHub Bengaluru,Bengaluru,Karnataka,Online
+3,RetailHub Chennai,Chennai,Tamil Nadu,Physical
+4,RetailHub Pune,Pune,Maharashtra,Physical
+5,RetailHub Mumbai,Mumbai,Maharashtra,Physical
+6,RetailHub Vijayawada,Vijayawada,Andhra Pradesh,Online
+7,RetailHub Warangal,Warangal,Telangana,Physical
+8,RetailHub Delhi,Delhi,Delhi,Online

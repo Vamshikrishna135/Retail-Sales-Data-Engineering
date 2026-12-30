@@ -1,0 +1,97 @@
+product_id,category_id,product_name,category_name,unit_price,cost_price,stock_quantity
+2001,1,Bluetooth Speaker,Electronics,826.0,495.92,163
+2002,1,Wireless Mouse,Electronics,304.0,228.89,223
+2003,1,Smart Watch,Electronics,790.0,548.78,93
+2004,1,Headphones,Electronics,1628.0,1291.14,43
+2005,1,Power Bank,Electronics,2117.0,1652.26,226
+2006,1,Keyboard,Electronics,9929.0,5880.78,89
+2007,1,USB Drive,Electronics,3561.0,2038.67,60
+2008,1,Webcam,Electronics,2329.0,1322.47,38
+2009,1,Bluetooth Speaker 2,Electronics,828.0,470.73,247
+2010,1,Wireless Mouse 2,Electronics,457.0,345.86,41
+2011,1,Smart Watch 2,Electronics,8844.0,6576.44,149
+2012,1,Headphones 2,Electronics,542.0,417.63,161
+2013,2,T-Shirt,Clothing,3758.0,2557.44,163
+2014,2,Jeans,Clothing,11271.0,7459.69,181
+2015,2,Formal Shirt,Clothing,8484.0,5658.09,93
+2016,2,Kurta,Clothing,910.0,681.72,50
+2017,2,Jacket,Clothing,9398.0,5529.62,72
+2018,2,Sportswear,Clothing,9087.0,6910.82,69
+2019,2,Dress,Clothing,8299.0,5987.83,89
+2020,2,Sneakers,Clothing,7785.0,4433.06,215
+2021,2,T-Shirt 2,Clothing,10590.0,6639.04,193
+2022,2,Jeans 2,Clothing,9056.0,6540.47,61
+2023,2,Formal Shirt 2,Clothing,7840.0,4890.24,228
+2024,2,Kurta 2,Clothing,11820.0,7357.46,146
+2025,3,Mixer Grinder,Home & Kitchen,4135.0,2917.1,143
+2026,3,Water Bottle,Home & Kitchen,5398.0,3810.38,156
+2027,3,Cookware Set,Home & Kitchen,11104.0,8032.47,42
+2028,3,Bedsheet,Home & Kitchen,7446.0,5365.94,171
+2029,3,Storage Box,Home & Kitchen,7351.0,4864.23,27
+2030,3,Desk Lamp,Home & Kitchen,711.0,406.46,108
+2031,3,Toaster,Home & Kitchen,11953.0,7891.86,63
+2032,3,Pillow,Home & Kitchen,10006.0,6096.31,188
+2033,3,Mixer Grinder 2,Home & Kitchen,10160.0,6974.33,209
+2034,3,Water Bottle 2,Home & Kitchen,541.0,361.46,192
+2035,3,Cookware Set 2,Home & Kitchen,6531.0,4603.9,129
+2036,3,Bedsheet 2,Home & Kitchen,8684.0,5843.93,232
+2037,4,Face Wash,Beauty,11511.0,8063.45,136
+2038,4,Shampoo,Beauty,11984.0,6806.46,187
+2039,4,Moisturizer,Beauty,4976.0,3335.9,133
+2040,4,Sunscreen,Beauty,6223.0,4190.42,231
+2041,4,Perfume,Beauty,6732.0,5321.98,122
+2042,4,Hair Oil,Beauty,6205.0,3693.35,118
+2043,4,Lip Balm,Beauty,5168.0,2965.38,62
+2044,4,Body Lotion,Beauty,7085.0,4661.83,10
+2045,4,Face Wash 2,Beauty,4460.0,3270.82,194
+2046,4,Shampoo 2,Beauty,8542.0,5915.3,17
+2047,4,Moisturizer 2,Beauty,11708.0,9193.93,47
+2048,4,Sunscreen 2,Beauty,11604.0,8200.08,50
+2049,5,Yoga Mat,Sports,2422.0,1720.57,88
+2050,5,Cricket Bat,Sports,3765.0,2785.76,108
+2051,5,Football,Sports,1920.0,1490.78,65
+2052,5,Dumbbells,Sports,11339.0,8379.79,130
+2053,5,Skipping Rope,Sports,5955.0,4762.26,213
+2054,5,Badminton Racket,Sports,9703.0,6032.58,63
+2055,5,Gym Gloves,Sports,4261.0,2623.57,70
+2056,5,Cycling Helmet,Sports,7701.0,6148.33,149
+2057,5,Yoga Mat 2,Sports,203.0,138.38,247
+2058,5,Cricket Bat 2,Sports,4155.0,3178.54,163
+2059,5,Football 2,Sports,4882.0,2933.91,233
+2060,5,Dumbbells 2,Sports,4611.0,3496.1,136
+2061,6,Python Basics,Books,2775.0,1831.37,82
+2062,6,Data Analytics Guide,Books,2973.0,2367.29,246
+2063,6,Business Strategy,Books,11039.0,8274.97,227
+2064,6,Mystery Novel,Books,11530.0,7266.35,74
+2065,6,Finance Handbook,Books,7678.0,5299.31,141
+2066,6,SQL Cookbook,Books,2174.0,1541.73,131
+2067,6,History Book,Books,5008.0,3692.37,107
+2068,6,Science Journal,Books,9711.0,6143.85,90
+2069,6,Python Basics 2,Books,6377.0,3808.2,40
+2070,6,Data Analytics Guide 2,Books,6435.0,4257.21,214
+2071,6,Business Strategy 2,Books,769.0,568.93,64
+2072,6,Mystery Novel 2,Books,11817.0,6561.85,142
+2073,7,Rice 5kg,Grocery,11715.0,6961.64,85
+2074,7,Cooking Oil 1L,Grocery,3136.0,1940.42,167
+2075,7,Coffee 200g,Grocery,8277.0,4666.02,25
+2076,7,Green Tea,Grocery,11085.0,6156.95,149
+2077,7,Dry Fruits,Grocery,363.0,213.75,213
+2078,7,Breakfast Cereal,Grocery,6274.0,4148.19,155
+2079,7,Pasta Pack,Grocery,8130.0,4617.43,116
+2080,7,Spice Box,Grocery,5476.0,4234.39,202
+2081,7,Rice 5kg 2,Grocery,1600.0,951.44,12
+2082,7,Cooking Oil 1L 2,Grocery,7168.0,4927.09,226
+2083,7,Coffee 200g 2,Grocery,8211.0,4932.33,46
+2084,7,Green Tea 2,Grocery,9718.0,7105.84,168
+2085,8,Wallet,Accessories,2437.0,1921.06,153
+2086,8,Backpack,Accessories,10467.0,6542.59,128
+2087,8,Sunglasses,Accessories,11059.0,7076.84,124
+2088,8,Belt,Accessories,8910.0,5002.88,63
+2089,8,Watch Strap,Accessories,1346.0,979.69,94
+2090,8,Cap,Accessories,4372.0,2884.62,14
+2091,8,Travel Pouch,Accessories,6569.0,4615.39,164
+2092,8,Laptop Sleeve,Accessories,7615.0,5731.28,196
+2093,8,Wallet 2,Accessories,2736.0,1575.11,180
+2094,8,Backpack 2,Accessories,10390.0,7281.85,124
+2095,8,Sunglasses 2,Accessories,8368.0,4691.42,68
+2096,8,Belt 2,Accessories,10390.0,6896.09,63
